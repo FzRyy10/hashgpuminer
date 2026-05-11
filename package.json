@@ -1,0 +1,26 @@
+{
+  "name": "hash256-miner",
+  "version": "3.0.0",
+  "description": "HASH256 CPU + GPU OpenCL Miner — multi-instance, anti-overlap nonce",
+  "main": "miner.js",
+  "scripts": {
+    "start":         "node miner.js",
+    "start:cpu":     "MINER_BACKEND=cpu node miner.js",
+    "start:gpu":     "MINER_BACKEND=opencl node miner.js",
+    "start:inst0":   "INSTANCE_INDEX=0 INSTANCE_TOTAL=2 MINER_BACKEND=opencl node miner.js",
+    "start:inst1":   "INSTANCE_INDEX=1 INSTANCE_TOTAL=2 MINER_BACKEND=opencl node miner.js",
+    "check":         "node check-state.js",
+    "build:opencl":  "bash scripts/build-opencl.sh",
+    "install:gpu":   "bash scripts/install-gpu-deps.sh"
+  },
+  "dependencies": {
+    "dotenv":  "^16.0.0",
+    "ethers":  "^6.0.0",
+    "js-sha3": "^0.9.3",
+    "keccak":  "^3.0.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

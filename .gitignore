@@ -1,0 +1,21 @@
+# Environment - JANGAN di-commit!
+.env
+
+# Dependencies
+node_modules/
+
+# Log
+miner.log
+*.log
+
+# Build artifacts
+native/
+bin/hash256-opencl
+bin/hash256-opencl.exe
+
+# OS
+.DS_Store
+Thumbs.db
+-e 
+# Keep bin folder
+!bin/.gitkeep
